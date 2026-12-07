@@ -7,10 +7,11 @@ st.set_page_config(layout="wide")
 st.markdown("""
     <style>
     div.stButton > button {
-        width: 300px;            /* Фиксированная ширина всех кнопок */
-        height: auto !important; /* Высота подстраивается под длину текста */
-        white-space: normal;     /* Разрешаем перенос длинного текста */
-        word-wrap: break-word;
+        width: 100% !important;
+        height: auto !important;
+        min-height: 45px; /* Минимальная высота для однострочных кнопок */
+        white-space: normal !important;
+        padding: 10px 14px !important;
     }
     </style>
 """, unsafe_allow_html=True)
