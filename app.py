@@ -7,8 +7,9 @@ st.set_page_config(layout="wide")
 st.markdown("""
     <style>
     div.stButton > button {
-        width: 300px;           /* Фиксированная ширина всех кнопок */
-        white-space: normal;    /* Разрешаем перенос длинного текста */
+        width: 300px;            /* Фиксированная ширина всех кнопок */
+        height: auto !important; /* Высота подстраивается под длину текста */
+        white-space: normal;     /* Разрешаем перенос длинного текста */
         word-wrap: break-word;
     }
     </style>
