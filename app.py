@@ -7,7 +7,7 @@ st.set_page_config(layout="wide")
 st.markdown("""
     <style>
     div.stButton > button {
-        width: 100% !important;
+        width: 300px;
         height: auto !important;
         min-height: 45px; /* Минимальная высота для однострочных кнопок */
         white-space: normal !important;
