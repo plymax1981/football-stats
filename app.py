@@ -83,9 +83,7 @@ QUERIES = {
 st.divider()
 
 # 3. Кнопки и выполнение запроса с подстановкой параметров
-COLS_COUNT = 1
-cols = st.columns(COLS_COUNT)
-
+cols = st.columns(len(QUERIES))
 for idx, (title, sql) in enumerate(QUERIES.items()):
     with cols[idx]:
         if st.button(title, use_container_width=True):
