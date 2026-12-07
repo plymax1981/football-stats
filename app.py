@@ -12,7 +12,7 @@ st.markdown("""
         word-wrap: break-word;
     }
     </style>
-""", unsafe_allow_html=True
+""", unsafe_allow_html=True)
 
 st.title("Футбольная статистика")
 st.subheader("Рекорды и серии с 1950 года")
