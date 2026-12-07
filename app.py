@@ -60,6 +60,24 @@ QUERIES = {
         ORDER BY streak_length DESC
         LIMIT 20;
     """,
+    "Самые длинные серии заданного количества голов": """
+        SELECT team, streak_length, start_date, end_date
+        FROM streaks
+        WHERE tournament = %(league)s
+          AND season_year BETWEEN %(year_from)s AND %(year_to)s
+          AND streak_length >= %(min_streak)s
+        ORDER BY streak_length DESC
+        LIMIT 20;
+    """,
+    "Самые длинные серии заданного количества голов определенной команды": """
+        SELECT team, streak_length, start_date, end_date
+        FROM streaks
+        WHERE tournament = %(league)s
+          AND season_year BETWEEN %(year_from)s AND %(year_to)s
+          AND streak_length >= %(min_streak)s
+        ORDER BY streak_length DESC
+        LIMIT 20;
+    """,
     "Самые результативные туры": """
         SELECT season_year, round, SUM(total_goals) AS goals
         FROM matches
