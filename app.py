@@ -83,7 +83,7 @@ QUERIES = {
 st.divider()
 
 # 3. Кнопки и выполнение запроса с подстановкой параметров
-COLS_COUNT = 3
+COLS_COUNT = 1
 cols = st.columns(COLS_COUNT)
 
 for idx, (title, sql) in enumerate(QUERIES.items()):
