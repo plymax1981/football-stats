@@ -3,7 +3,9 @@ import psycopg2
 import streamlit as st
 
 st.set_page_config(layout="wide")
-st.title("Футбольная статистика с фильтрами")
+st.title("Футбольная статистика")
+st.subheader("Рекорды и серии с 1950 года")
+st.caption("Каждый вывод статистики списывает с вашей карточки 20BYN. Знатокам "МС повезло" - бесплатно")
 
 # 1. Блок фильтров (виджеты для ввода параметров)
 col_f1, col_f2, col_f3 = st.columns(3)
