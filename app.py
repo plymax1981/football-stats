@@ -3,6 +3,17 @@ import psycopg2
 import streamlit as st
 
 st.set_page_config(layout="wide")
+
+st.markdown("""
+    <style>
+    div.stButton > button {
+        height: 70px;           /* Фиксированная высота всех кнопок */
+        white-space: normal;    /* Разрешаем перенос длинного текста */
+        word-wrap: break-word;
+    }
+    </style>
+""", unsafe_allow_html=True
+
 st.title("Футбольная статистика")
 st.subheader("Рекорды и серии с 1950 года")
 st.caption("Каждый вывод статистики списывает с вашей карточки 20BYN. Знатокам \"МС повезло\" - бесплатно")
