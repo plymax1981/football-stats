@@ -7,7 +7,7 @@ st.set_page_config(layout="wide")
 st.markdown("""
     <style>
     div.stButton > button {
-        height: 70px;           /* Фиксированная высота всех кнопок */
+        height: 170px;           /* Фиксированная высота всех кнопок */
         white-space: normal;    /* Разрешаем перенос длинного текста */
         word-wrap: break-word;
     }
