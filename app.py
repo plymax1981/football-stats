@@ -19,7 +19,7 @@ with col_f2:
     year_range = st.slider("Период (годы)", 1950, 2026, (1990, 2026))
 
 with col_f3:
-    min_streak = st.number_input("Мин. длина серии", min_value=2, max_value=50, value=1)
+    min_streak = st.number_input("Мин. длина серии", min_value=2, max_value=50, value=5)
 
 # Собираем все выбранные значения в один словарь
 sql_params = {
