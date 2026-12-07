@@ -6,6 +6,7 @@ st.set_page_config(layout="wide")
 
 st.markdown("""
     <style>
+    /* Ширина по колонке, высота подстраивается под текст */
     div.stButton > button {
         width: 300px;
         height: auto !important;
@@ -13,6 +14,16 @@ st.markdown("""
         white-space: normal !important;
         padding: 10px 14px !important;
     }
+    
+    /* Перенос текста внутри тега <p> */
+    div.stButton > button p {
+        white-space: normal !important;
+        word-break: break-word !important;
+        line-height: 1.3 !important;
+        margin: 0 !important;
+    }
+
+
     </style>
 """, unsafe_allow_html=True)
 
