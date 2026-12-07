@@ -82,16 +82,29 @@ QUERIES = {
 
 st.divider()
 
-# 3. Кнопки и выполнение запроса с подстановкой параметров
-cols = st.columns(len(QUERIES))
-for idx, (title, sql) in enumerate(QUERIES.items()):
-    with cols[idx]:
+# 2. Настраиваем сетку: создаем 3 колонки
+COLS_COUNT = 1
+cols = st.columns(COLS_COUNT)
+
+selected_title = None
+selected_query = None
+
+# 3. Распределяем кнопки по колонкам сетки
+for index, (title, sql) in enumerate(QUERIES.items()):
+    with cols[index % COLS_COUNT]:
+        # use_container_width=True растягивает кнопку на всю ширину ячейки сетки
         if st.button(title, use_container_width=True):
-            conn = psycopg2.connect(st.secrets["DB_URL"])
-            
-            # Ключевой момент: передаем params=sql_params
-            df = pd.read_sql(sql, conn, params=sql_params)
-            conn.close()
-            
-            st.subheader(f"{title} ({selected_league}, {year_range[0]}–{year_range[1]})")
-            st.dataframe(df, use_container_width=True)
+            selected_title = title
+            selected_query = sql
+
+st.divider() # Горизонтальная разделительная линия под сеткой
+
+# 4. Если какая-то кнопка нажата — выполняем SQL и рисуем широкую таблицу внизу
+if selected_query:
+    st.subheader(selected_title)
+    
+    conn = psycopg2.connect(st.secrets["DB_URL"])
+    df = pd.read_sql(selected_query, conn)
+    conn.close()
+    
+    st.dataframe(df, use_container_width=True)
