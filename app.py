@@ -124,7 +124,7 @@ QUERIES = {
 
 st.divider()
 
-# 2. Настраиваем сетку: создаем 3 колонки
+# 2. Настраиваем сетку: создаем 1 колонку
 COLS_COUNT = 1
 cols = st.columns(COLS_COUNT)
 
