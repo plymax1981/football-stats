@@ -85,3 +85,15 @@ if selected_query:
     conn.close()
     
     st.dataframe(df, use_container_width=True)
+
+if st.button("Показать тестовую таблицу, чтобы понимать, как это все будет выглядеть"):
+    # Временная заглушка вместо обращения к БД:
+    df = pd.DataFrame({
+        "Команда": ["Real Madrid", "Barcelona", "Bayern Munich", "Arsenal"],
+        "Турнир": ["La Liga", "La Liga", "Bundesliga", "Premier League"],
+        "Серия побед":,
+        "Дата начала": ["2016-03-02", "2010-10-16", "2013-10-19", "2002-02-10"],
+        "Дата конца": ["2016-09-18", "2011-02-05", "2014-03-25", "2002-08-18"],
+    })
+    
+    st.dataframe(df, use_container_width=True)
