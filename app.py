@@ -69,7 +69,8 @@ selected_query = None
 for index, (title, sql) in enumerate(QUERIES.items()):
     with cols[index % COLS_COUNT]:
         # use_container_width=True растягивает кнопку на всю ширину ячейки сетки
-        if st.button(title, use_container_width=True):
+        if st.button(title):
+        #, use_container_width=True):
             selected_title = title
             selected_query = sql
 
