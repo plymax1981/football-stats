@@ -92,8 +92,14 @@ if st.button("Показать тестовую неотсортированну
         "Команда": ["Real Madrid", "Barcelona", "Bayern Munich", "Arsenal"],
         "Турнир": ["La Liga", "La Liga", "Bundesliga", "Premier League"],
         "Серия побед": [13, 25, 16, 14],
-        "Дата начала": ["2016-03-02", "2010-10-16", "2013-10-19", "2002-02-10"],
-        "Дата конца": ["2016-09-18", "2011-02-05", "2014-03-25", "2002-08-18"],
+        "Дата начала": pd.to_datetime(["2016-03-02", "2010-10-16", "2013-10-19", "2002-02-10"]),
+        "Дата конца": pd.to_datetime(["2016-09-18", "2011-02-05", "2014-03-25", "2002-08-18"]),
     })
     
-    st.dataframe(df, use_container_width=True)
+    st.dataframe(
+        df,
+        use_container_width=True,
+        column_config={
+            "Дата начала": st.column_config.DateColumn("Дата начала", format="DD.MM.YYYY"),
+            "Дата конца": st.column_config.DateColumn("Дата конца", format="DD.MM.YYYY"),
+        })
