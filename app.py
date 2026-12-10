@@ -89,7 +89,7 @@ if selected_query:
 if st.button("Показать тестовую неотсортированную таблицу, чтобы понимать, как это все будет выглядеть"):
     # Временная заглушка вместо обращения к БД:
     df = pd.DataFrame({
-        "Команда": ["Real Madrid", "Barcelona, Champions!!!", "Bayern Munich", "Arsenal"],
+        "Команда": ["Real Madrid", "Barcelona", "Bayern Munich", "Arsenal"],
         "Турнир": ["La Liga", "La Liga", "Bundesliga", "Premier League"],
         "Серия побед": [13, 25, 16, 14],
         "Дата начала": pd.to_datetime(["2016-03-02", "2010-10-16", "2013-10-19", "2002-02-10"]),
