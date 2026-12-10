@@ -86,7 +86,7 @@ if selected_query:
     
     st.dataframe(df, use_container_width=True)
 
-if st.button("Показать тестовую таблицу, чтобы понимать, как это все будет выглядеть"):
+if st.button("Показать тестовую неотсортированную таблицу, чтобы понимать, как это все будет выглядеть"):
     # Временная заглушка вместо обращения к БД:
     df = pd.DataFrame({
         "Команда": ["Real Madrid", "Barcelona", "Bayern Munich", "Arsenal"],
