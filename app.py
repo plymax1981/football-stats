@@ -1,6 +1,7 @@
 import pandas as pd
 import psycopg2
 import streamlit as st
+import streamlit.components.v1 as components
 from queries import QUERIES
 
 st.set_page_config(layout="wide")
