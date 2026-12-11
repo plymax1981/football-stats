@@ -79,12 +79,11 @@ st.divider() # Горизонтальная разделительная лин�
 # 4. Если какая-то кнопка нажата — выполняем SQL и рисуем широкую таблицу внизу
 if selected_query:
     st.markdown('<div id="result-anchor"></div>', unsafe_allow_html=True)
+    st.subheader(selected_title)
     
     conn = psycopg2.connect(st.secrets["DB_URL"])
     df = pd.read_sql(selected_query, conn)
     conn.close()
-
-    st.subheader(selected_title)
     
     st.dataframe(df, use_container_width=True)
 
@@ -101,9 +100,8 @@ if selected_query:
     )
 
 if st.button("Показать тестовую неотсортированную таблицу, чтобы понимать, как это все будет выглядеть"):
-    
     st.markdown('<div id="result-anchor"></div>', unsafe_allow_html=True)
-    st.subheader("Тестовая таблица")
+
     
     # Временная заглушка вместо обращения к БД:
     df = pd.DataFrame({
@@ -113,6 +111,8 @@ if st.button("Показать тестовую неотсортированну
         "Дата начала": pd.to_datetime(["2016-03-02", "2010-10-16", "2013-10-19", "2002-02-10"]),
         "Дата конца": pd.to_datetime(["2016-09-18", "2011-02-05", "2014-03-25", "2002-08-18"]),
     })
+    
+    st.subheader("Тестовая таблица")
     
     st.dataframe(
         df,
