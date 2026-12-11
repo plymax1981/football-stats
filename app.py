@@ -120,3 +120,15 @@ if st.button("Показать тестовую неотсортированну
             "Дата конца": st.column_config.DateColumn("Дата конца", format="DD.MM.YYYY"),
         }
     )
+
+    components.html(
+        """
+        <script>
+            const anchor = window.parent.document.getElementById('result-anchor');
+            if (anchor) {
+                anchor.scrollIntoView({ behavior: 'smooth', block: 'start' });
+            }
+        </script>
+        """,
+        height=0,
+    )
