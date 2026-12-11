@@ -100,6 +100,10 @@ if selected_query:
     )
 
 if st.button("Показать тестовую неотсортированную таблицу, чтобы понимать, как это все будет выглядеть"):
+    
+    st.markdown('<div id="result-anchor"></div>', unsafe_allow_html=True)
+    st.subheader("Тестовая таблица")
+    
     # Временная заглушка вместо обращения к БД:
     df = pd.DataFrame({
         "Команда": ["Real Madrid", "Barcelona", "Bayern Munich", "Arsenal"],
@@ -108,9 +112,6 @@ if st.button("Показать тестовую неотсортированну
         "Дата начала": pd.to_datetime(["2016-03-02", "2010-10-16", "2013-10-19", "2002-02-10"]),
         "Дата конца": pd.to_datetime(["2016-09-18", "2011-02-05", "2014-03-25", "2002-08-18"]),
     })
-
-    st.markdown('<div id="result-anchor"></div>', unsafe_allow_html=True)
-    st.subheader("Тестовая таблица")
     
     st.dataframe(
         df,
