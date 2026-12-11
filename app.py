@@ -78,6 +78,7 @@ st.divider() # Горизонтальная разделительная лин�
 
 # 4. Если какая-то кнопка нажата — выполняем SQL и рисуем широкую таблицу внизу
 if selected_query:
+    st.markdown('<div id="result-anchor"></div>', unsafe_allow_html=True)
     st.subheader(selected_title)
     
     conn = psycopg2.connect(st.secrets["DB_URL"])
@@ -85,6 +86,18 @@ if selected_query:
     conn.close()
     
     st.dataframe(df, use_container_width=True)
+
+    components.html(
+        """
+        <script>
+            const anchor = window.parent.document.getElementById('result-anchor');
+            if (anchor) {
+                anchor.scrollIntoView({ behavior: 'smooth', block: 'start' });
+            }
+        </script>
+        """,
+        height=0,
+    )
 
 if st.button("Показать тестовую неотсортированную таблицу, чтобы понимать, как это все будет выглядеть"):
     # Временная заглушка вместо обращения к БД:
