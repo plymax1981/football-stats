@@ -79,11 +79,12 @@ st.divider() # Горизонтальная разделительная лин�
 # 4. Если какая-то кнопка нажата — выполняем SQL и рисуем широкую таблицу внизу
 if selected_query:
     st.markdown('<div id="result-anchor"></div>', unsafe_allow_html=True)
-    st.subheader(selected_title)
     
     conn = psycopg2.connect(st.secrets["DB_URL"])
     df = pd.read_sql(selected_query, conn)
     conn.close()
+
+    st.subheader(selected_title)
     
     st.dataframe(df, use_container_width=True)
 
