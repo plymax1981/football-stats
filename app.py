@@ -81,13 +81,11 @@ st.divider() # Горизонтальная разделительная лин�
 if selected_query:
     st.markdown('<div id="result-anchor"></div>', unsafe_allow_html=True)
 
-    """
-    st.subheader(selected_title)
-    conn = psycopg2.connect(st.secrets["DB_URL"])
-    df = pd.read_sql(selected_query, conn)
-    conn.close()
-    st.dataframe(df, use_container_width=True)
-    """
+    # st.subheader(selected_title)
+    # conn = psycopg2.connect(st.secrets["DB_URL"])
+    # df = pd.read_sql(selected_query, conn)
+    # conn.close()
+    # st.dataframe(df, use_container_width=True)
     
     components.html(
         """
