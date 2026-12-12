@@ -83,11 +83,11 @@ for index, (title, sql) in enumerate(QUERIES.items()):
                 "Дата конца": pd.to_datetime(["2016-09-18", "2011-02-05", "2014-03-25", "2002-08-18"]),
             })
 
+            st.markdown('<div id="result-anchor"></div>', unsafe_allow_html=True)
+
             st.caption("Результаты еще не загружены в базу")
             st.caption("Это тестовая таблица, просто чтобы показать общий интерфейс приложения")
 
-            st.markdown('<div id="result-anchor"></div>', unsafe_allow_html=True)
-    
             st.dataframe(
                  df,
                  use_container_width=True,
