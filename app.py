@@ -87,8 +87,8 @@ if selected_query:
     # conn.close()
     # st.dataframe(df, use_container_width=True)
 
-    st.subheader("Результаты еще не загружены в базу")
-    st.subheader("Это тестовая таблица, просто чтобы показать общий интерфейс")
+    st.caption("Результаты еще не загружены в базу")
+    st.caption("Это тестовая таблица, просто чтобы показать общий интерфейс")
     
     # Временная заглушка вместо обращения к БД:
     df = pd.DataFrame({
