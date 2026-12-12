@@ -86,8 +86,9 @@ if selected_query:
     # df = pd.read_sql(selected_query, conn)
     # conn.close()
     # st.dataframe(df, use_container_width=True)
-    
-    st.subheader("Тестовая таблица, просто чтобы показать общий интерфейс")
+
+    st.subheader("Результаты еще не загружены в базу")
+    st.subheader("Это тестовая таблица, просто чтобы показать общий интерфейс")
     
     # Временная заглушка вместо обращения к БД:
     df = pd.DataFrame({
