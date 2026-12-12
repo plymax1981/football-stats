@@ -92,8 +92,20 @@ for index, (title, sql) in enumerate(QUERIES.items()):
                   column_config={
                       "Дата начала": st.column_config.DateColumn("Дата начала", format="DD.MM.YYYY"),
                        "Дата конца": st.column_config.DateColumn("Дата конца", format="DD.MM.YYYY"),
-            }
-    )
+                  }
+            )
+
+            components.html(
+                """
+                <script>
+                    const anchor = window.parent.document.getElementById('result-anchor');
+                        if (anchor) {
+                            anchor.scrollIntoView({ behavior: 'smooth', block: 'start' });
+                        }
+                </script>
+                """,
+                height=0,
+            )
 
 st.divider() # Горизонтальная разделительная линия под сеткой
 
