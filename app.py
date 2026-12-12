@@ -83,7 +83,7 @@ for index, (title, sql) in enumerate(QUERIES.items()):
                 "Дата конца": pd.to_datetime(["2016-09-18", "2011-02-05", "2014-03-25", "2002-08-18"]),
             })
 
-            st.markdown('<div id="result-anchor"></div>', unsafe_allow_html=True)
+            # st.markdown('<div id="result-anchor"></div>', unsafe_allow_html=True)
 
             # Ставим якорь с отступом сверху (70px), чтобы заголовок не прятался под шапкой Streamlit
             st.markdown(
