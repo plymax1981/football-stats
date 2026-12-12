@@ -85,6 +85,12 @@ for index, (title, sql) in enumerate(QUERIES.items()):
 
             st.markdown('<div id="result-anchor"></div>', unsafe_allow_html=True)
 
+            # Ставим якорь с отступом сверху (70px), чтобы заголовок не прятался под шапкой Streamlit
+            st.markdown(
+                '<div id="result-anchor" style="scroll-margin-top: 70px;"></div>',
+                unsafe_allow_html=True
+            )
+
             st.caption("Результаты еще не загружены в базу")
             st.caption("Это тестовая таблица, просто чтобы показать общий интерфейс приложения")
 
