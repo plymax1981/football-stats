@@ -87,21 +87,7 @@ if selected_query:
     # conn.close()
     # st.dataframe(df, use_container_width=True)
     
-    components.html(
-        """
-        <script>
-            const anchor = window.parent.document.getElementById('result-anchor');
-            if (anchor) {
-                anchor.scrollIntoView({ behavior: 'smooth', block: 'start' });
-            }
-        </script>
-        """,
-        height=0,
-    )
-
-if st.button("Показать тестовую неотсортированную таблицу, чтобы понимать, как это все будет выглядеть"):
-    st.markdown('<div id="result-anchor"></div>', unsafe_allow_html=True)
-    st.subheader("Тестовая таблица")
+    st.subheader("Тестовая таблица, просто чтобы показать общий интерфейс")
     
     # Временная заглушка вместо обращения к БД:
     df = pd.DataFrame({
