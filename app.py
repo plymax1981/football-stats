@@ -85,6 +85,8 @@ for index, (title, sql) in enumerate(QUERIES.items()):
 
             st.caption("Результаты еще не загружены в базу")
             st.caption("Это тестовая таблица, просто чтобы показать общий интерфейс приложения")
+
+            st.markdown('<div id="result-anchor"></div>', unsafe_allow_html=True)
     
             st.dataframe(
                  df,
