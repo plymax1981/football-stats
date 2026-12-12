@@ -128,14 +128,14 @@ if selected_query:
     #     }
     # )
 
-    components.html(
-        """
-        <script>
-            const anchor = window.parent.document.getElementById('result-anchor');
-            if (anchor) {
-                anchor.scrollIntoView({ behavior: 'smooth', block: 'start' });
-            }
-        </script>
-        """,
-        height=0,
-    )
+    # components.html(
+    #     """
+    #     <script>
+    #         const anchor = window.parent.document.getElementById('result-anchor');
+    #         if (anchor) {
+    #             anchor.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    #         }
+    #     </script>
+    #     """,
+    #     height=0,
+    # )
