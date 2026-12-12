@@ -86,10 +86,9 @@ if selected_query:
     conn = psycopg2.connect(st.secrets["DB_URL"])
     df = pd.read_sql(selected_query, conn)
     conn.close()
+    st.dataframe(df, use_container_width=True)
     """
     
-    st.dataframe(df, use_container_width=True)
-
     components.html(
         """
         <script>
